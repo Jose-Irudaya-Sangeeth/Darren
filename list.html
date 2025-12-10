@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>List and Table in Html</title>
+    <style>
+        body{
+            font-family: fantasy;
+            background: linear-gradient(135deg, red,black,blue);
+            height: 100vh;
+        }
+        h2{
+            font-size: 28px;
+            color: yellow;
+        }
+        ul, ol, dl{
+            background: white;
+            padding: 20px;
+            border-radius: 10px;  
+            width: 300px;  
+            box-shadow: 0 4px 10px white;       
+        }
+
+        li{
+            padding: 5px;
+        }
+
+        li:hover{
+            background-color: rgb(218, 218, 22);
+            transition: 0.3s;
+        }
+
+        dt{
+            font-weight: bold;
+            color: #0d47a1;
+        } 
+
+        dd{
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <!--Unordered list -->
+    <h2>My Favorite Foods (unordered list)</h2>
+    <ul>
+        <li>Pizza</li>
+        <li>Chicken</li>
+        <li>Ice cream</li>
+    </ul>
+
+    <!--Ordered list-->
+    <h2>My Favorite Games (ordered list)</h2>
+    <ol>
+        <li>Roblox</li>
+        <li>Fall guys</li>
+        <li>Poki</li>
+    </ol>
+
+    <!--Description List-->
+    <h2>Glossary (Description list)</h2>
+    <dl>
+        <dt>HTML</dt>
+        <dd>Creates the structure of a webpage</dd>
+        
+        <dt>CSS</dt>
+        <dd>Adds styles and colors to webpage</dd>
+    </dl>
+</body>
+</html>
